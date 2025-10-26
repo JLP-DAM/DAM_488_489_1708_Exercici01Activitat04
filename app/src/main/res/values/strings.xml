@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Exercici1Activitat04</string>
+    <string name="Welcome">Benvingut, introdueix el teu nom</string>
+    <string name="Start">Inicia</string>
+    <string name="Try">Adivina</string>
+    <string name="Return">Torna</string>
+</resources>
